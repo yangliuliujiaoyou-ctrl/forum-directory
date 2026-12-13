@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scope": "all_public_topics",
+  "canonical_origin": "https://forum.example.invalid",
+  "snapshot_at": "2026-12-14T00:00:00Z",
+  "source_revision": "synthetic-example-v1",
+  "records": [
+    {
+      "tid": 1,
+      "author_id": 10,
+      "nickname": "青禾",
+      "cid": 1,
+      "category_name": "技术交流",
+      "channel": "channel-a",
+      "title": "静态目录的整理方法",
+      "issue": "",
+      "published_at": "2026-11-01T00:00:00Z",
+      "updated_at": null,
+      "canonical_path": "/topic/1",
+      "public": true,
+      "http_status": 200
+    },
+    {
+      "tid": 2,
+      "author_id": 10,
+      "nickname": "青禾",
+      "cid": 1,
+      "category_name": "技术交流",
+      "channel": "channel-a",
+      "title": "如何保留公开帖子的历史链接",
+      "issue": "",
+      "published_at": "2026-12-01T00:00:00Z",
+      "updated_at": null,
+      "canonical_path": "/topic/2",
+      "public": true,
+      "http_status": 200
+    },
+    {
+      "tid": 3,
+      "author_id": 11,
+      "nickname": "山川",
+      "cid": 1,
+      "category_name": "技术交流",
+      "channel": "channel-a",
+      "title": "轻量页面的阅读与排版",
+      "issue": "",
+      "published_at": "2026-12-01T00:00:00Z",
+      "updated_at": null,
+      "canonical_path": "/topic/3",
+      "public": true,
+      "http_status": 200
+    },
+    {
+      "tid": 4,
+      "author_id": 12,
+      "nickname": "星河",
+      "cid": 2,
+      "category_name": "使用心得",
+      "channel": "channel-b",
+      "title": "分批生成与网站地图说明",
+      "issue": "",
+      "published_at": "2026-12-01T00:00:00Z",
+      "updated_at": null,
+      "canonical_path": "/topic/4",
+      "public": true,
+      "http_status": 200
+    }
+  ],
+  "removed": []
+}
