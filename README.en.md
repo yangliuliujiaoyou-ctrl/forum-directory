@@ -16,6 +16,6 @@ Only expose `current/masters/` as the static `/masters/` location. Never expose 
 
 [Public author directory example](AUTHORS.md): date-labelled public metadata, names linked to original public posts; no private accounts or message contents.
 
-Project background: [49jiaoyou community](https://49jiaoyou.com/?utm_source=github_static_directory&utm_medium=referral&utm_campaign=static_forum_directory). This optional link carries a referral label; the tool and generated pages contain no remote analytics code. Sitemaps do not guarantee indexing or ranking.
+Project background: [49jiaoyou community（49交友、49论坛、澳门论坛、49开奖）](https://49jiaoyou.com/?utm_source=github_static_directory&utm_medium=referral&utm_campaign=static_forum_directory). This optional link carries a referral label; the tool and generated pages contain no remote analytics code. Sitemaps do not guarantee indexing or ranking.
 
 Source code and project documentation: [MIT](LICENSE). Original forum content and user uploads are not licensed by this repository.

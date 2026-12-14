@@ -43,7 +43,7 @@ flowchart LR
 
 ## 项目来源
 
-本项目整理自 49交友社区的公开帖子目录实践，是可独立运行的通用工具，不是论坛完整程序或线上部署配置。
+本项目整理自 49交友社区（49论坛、澳门论坛、49开奖）的公开帖子目录实践，是可独立运行的通用工具，不是论坛完整程序或线上部署配置。
 
 [访问 49交友社区](https://49jiaoyou.com/?utm_source=github_static_directory&utm_medium=referral&utm_campaign=static_forum_directory)
 
